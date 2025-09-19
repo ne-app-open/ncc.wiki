@@ -1,9 +1,7 @@
-# NeCTI Wiki
+# Welcome!
 
-## Brief
+This wiki groups tutorials and documentation on NeCTI.
 
-This wiki groups tutorials and documentation on the NeCTI.
+## Purpose of the wiki
 
-## Why?
-
-In order for contributors to better understand the architecture and design trade-offs.
+The NeCTI wiki is a collection of pages of documentation and specifications. Expect more wiki pages soon.
