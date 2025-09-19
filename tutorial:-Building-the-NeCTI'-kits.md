@@ -1,4 +1,4 @@
-# Build the NeCTI' kits
+# Building the NeCTI' kits
 
 Let's choose `CompilerKit` as an example - this applies for the `DebuggerKit` as well.
 
