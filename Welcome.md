@@ -1,4 +1,4 @@
-# Welcome!
+# NeCTI Wiki
 
 This wiki groups tutorials and documentation on NeCTI.
 
