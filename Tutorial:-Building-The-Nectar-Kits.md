@@ -1,4 +1,4 @@
-# Building the Nectar kits
+# Building The Nectar Kits
 
 ## Abstract:
 
