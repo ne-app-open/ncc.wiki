@@ -1,1 +1,1 @@
-Welcome to the nectar wiki!
+Welcome to the ncc wiki!
