@@ -1,6 +1,6 @@
 ## Abstract:
 
-The Nectar frontend has support for Netwide Assembly syntax on AMD64 targets.
+The NCC frontend has support for Netwide Assembly syntax for the AMD64 target.
 
 You would need to pass `-fuse-nasm` in order to turn on this feature.
 
